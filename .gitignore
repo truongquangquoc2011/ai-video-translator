@@ -1,0 +1,20 @@
+# Frontend
+frontend/.next
+frontend/node_modules
+frontend/.env*
+
+# Backend
+backend/target
+backend/.env
+backend/src/main/resources/application.properties
+
+# AI Worker
+ai-worker/venv
+ai-worker/__pycache__
+ai-worker/.env
+ai-worker/test_output.mp3
+
+# Chung
+.env
+*.env
+.DS_Store
